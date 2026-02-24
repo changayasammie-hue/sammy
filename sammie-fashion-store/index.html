@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sammie Fashion Store - Where classic elegance meets modern style. Shop curated collections of premium fashion for men and women.">
+  <title>Sammie Fashion Store | Luxury Fashion</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home" class="page-transition">
+
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loading-logo">SAMMIE</div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">SAM<span>MIE</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="nav-cart" title="Shopping Cart">
+          🛒 <span class="cart-count">0</span>
+        </div>
+        <div class="nav-toggle">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-subtitle">New Season 2026</p>
+        <h1 class="hero-title">Redefine Your <em>Style</em></h1>
+        <p class="hero-description">Discover curated collections that blend timeless elegance with contemporary design. Elevate every moment with Sammie.</p>
+        <div class="hero-cta">
+          <a href="shop.html" class="btn btn-primary">Shop Now →</a>
+        </div>
+      </div>
+    </div>
+    <div class="floating-elements">
+      <div class="float-item"></div>
+      <div class="float-item"></div>
+      <div class="float-item"></div>
+      <div class="float-item"></div>
+      <div class="float-item"></div>
+      <div class="float-item"></div>
+    </div>
+  </section>
+
+  <!-- Featured Collections -->
+  <section class="featured-collections">
+    <div class="container">
+      <div class="section-heading reveal">
+        <span class="label">Curated For You</span>
+        <h2>Featured Collections</h2>
+        <p>Explore our handpicked selections crafted for the modern individual.</p>
+      </div>
+      <div class="collections-carousel">
+        <div class="collection-card reveal">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=800&fit=crop" alt="Women's Collection">
+          <div class="overlay">
+            <h3>Women's Elegance</h3>
+            <p>Timeless pieces for every occasion</p>
+          </div>
+        </div>
+        <div class="collection-card reveal">
+          <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=600&h=800&fit=crop" alt="Men's Collection">
+          <div class="overlay">
+            <h3>Men's Tailoring</h3>
+            <p>Sharp cuts, refined style</p>
+          </div>
+        </div>
+        <div class="collection-card reveal">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=800&fit=crop" alt="Accessories">
+          <div class="overlay">
+            <h3>Accessories</h3>
+            <p>Complete your look</p>
+          </div>
+        </div>
+        <div class="collection-card reveal">
+          <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&h=800&fit=crop" alt="New Arrivals">
+          <div class="overlay">
+            <h3>New Arrivals</h3>
+            <p>Fresh from the runway</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trending Products -->
+  <section class="trending-products">
+    <div class="container">
+      <div class="section-heading reveal">
+        <span class="label">What's Hot</span>
+        <h2>Trending Now</h2>
+        <p>Our most loved pieces, handpicked by our style curators.</p>
+      </div>
+      <div class="product-grid" id="trendingGrid"></div>
+    </div>
+  </section>
+
+  <!-- Brand Story -->
+  <section class="brand-story">
+    <div class="container">
+      <div class="brand-story-grid">
+        <div class="brand-story-image reveal">
+          <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=800&h=1000&fit=crop" alt="Brand Story">
+        </div>
+        <div class="brand-story-text reveal">
+          <h2>The Art of Dressing Well</h2>
+          <p>At Sammie Fashion Store, we believe that fashion is more than clothing — it's an expression of who you are. Every piece in our collection is carefully curated to help you tell your story with confidence.</p>
+          <p>Founded with a passion for blending classic craftsmanship with modern sensibility, we source the finest materials and work with artisans who share our commitment to excellence.</p>
+          <a href="about.html" class="btn btn-outline" style="margin-top:16px;">Our Story →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <h2>Join the Sammie Family</h2>
+      <p>Subscribe for exclusive offers, style tips, and early access to new collections.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay"></div>
+  <div class="cart-sidebar">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <span class="cart-close">✕</span>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span class="cart-total-price">$0.00</span>
+      </div>
+      <button class="btn btn-primary">Checkout</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-logo">SAM<span>MIE</span></div>
+          <p>Where classic elegance meets modern style. Curating premium fashion since 2018.</p>
+          <div class="footer-social">
+            <a href="#" title="Instagram">📷</a>
+            <a href="#" title="Twitter">🐦</a>
+            <a href="#" title="Facebook">📘</a>
+            <a href="#" title="Pinterest">📌</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="shop.html">Women</a></li>
+            <li><a href="shop.html">Men</a></li>
+            <li><a href="shop.html">Accessories</a></li>
+            <li><a href="shop.html">New Arrivals</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Customer Care</h3>
+          <ul>
+            <li><a href="contact.html">FAQ</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Size Guide</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sammie Fashion Store. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
